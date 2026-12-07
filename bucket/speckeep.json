@@ -1,16 +1,16 @@
 {
-  "version": "1.4.1",
+  "version": "2.0.0",
   "description": "Lightweight Spec-Driven Development kit for development agents and humans",
   "homepage": "https://github.com/bzdvdn/speckeep",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/bzdvdn/speckeep/releases/download/v1.4.1/speckeep_v1.4.1_windows_amd64.zip",
-      "hash": "aecc7c269dfcde039d99ff87548f46fabf602809daf2232f6eefcfa029b6b7b1"
+      "url": "https://github.com/bzdvdn/speckeep/releases/download/v2.0.0/speckeep_v2.0.0_windows_amd64.zip",
+      "hash": "58fb27212940f59c0e4df23fbe344e61dea013f8d13df40ce9ad6bcd72177f36"
     },
     "arm64": {
-      "url": "https://github.com/bzdvdn/speckeep/releases/download/v1.4.1/speckeep_v1.4.1_windows_arm64.zip",
-      "hash": "b112eb9d897ccfc149cbb9b73d145a7acadd15d714e15db73ec48f6c5a8d71b3"
+      "url": "https://github.com/bzdvdn/speckeep/releases/download/v2.0.0/speckeep_v2.0.0_windows_arm64.zip",
+      "hash": "959c56a0d74c07c200e011af1c7326163514e9c6c78016a16de4348f7a1407ce"
     }
   },
   "bin": "speckeep.exe",

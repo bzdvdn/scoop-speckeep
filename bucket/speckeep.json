@@ -6,11 +6,11 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/bzdvdn/speckeep/releases/download/v2.0.2/speckeep_v2.0.2_windows_amd64.zip",
-      "hash": "6b0f4be94feb0ec93b11f7c4fed0e63176f77587c2f2e5be7f4b4aff2a454bfc"
+      "hash": "9c8a3bb424e0fd4828eec167d5e37a800b7e9ee91dd4c7ecd54abfae95b86f69"
     },
     "arm64": {
       "url": "https://github.com/bzdvdn/speckeep/releases/download/v2.0.2/speckeep_v2.0.2_windows_arm64.zip",
-      "hash": "1c42e6961b046cec120d23332c6f43ed0e06bed7d0f5438224c7788bccac0a9e"
+      "hash": "339f20c67fe66c73e477a7cca8ccda92aabd541d65a93fda7ae6f56b08557b2d"
     }
   },
   "bin": "speckeep.exe",
